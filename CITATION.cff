@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this repository when referring to the graph or its formal proof."
+title: "The smallest counterexample to Written on the Wall II Conjecture 64"
+authors:
+  - name: "savirsingh"
+repository-code: "https://github.com/savirsingh/written-on-the-wall-ii-64"
+version: "1.0.0"
+date-released: 2026-11-27

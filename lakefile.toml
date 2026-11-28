@@ -1,0 +1,8 @@
+name = "wowii64"
+version = "1.0.0"
+defaultTargets = ["WOWII64"]
+
+[[lean_lib]]
+name = "WOWII64"
+roots = ["Graffiti64", "FreshNeighbor", "OrderReduction", "TwoLower", "NoEleven", "WowWitness", "MinimumOrder", "WOWII64"]
+leanOptions = { warningAsError = true }
