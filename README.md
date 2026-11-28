@@ -22,7 +22,7 @@ With elan installed, run these commands from the repository root. The project pi
 
 ```sh
 lake build
-lake env leanchecker --verbose Graffiti64 FreshNeighbor OrderReduction TwoLower NoEleven WowWitness MinimumOrder WOWII64
+./scripts/replay.sh
 ```
 
 The theorem proves both existence and the lower bound.
